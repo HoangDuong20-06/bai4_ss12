@@ -1,0 +1,12 @@
+Phân tích: Quản lý cấu hình trong Spring Boot
+Cách Spring Boot quản lý cấu hình mặc định:
+Spring Boot sử dụng cơ chế "Convention over Configuration" (Quy ước thay vì cấu hình). Framework này đóng gói sẵn một file
+cấu hình mặc định bên trong các tệp JAR của nó (thông thường nằm trong module spring-boot-autoconfigure). Khi ứng dụng khởi chạy,
+Spring Boot sẽ nạp các giá trị mặc định này (ví dụ: Port 8080, Tomcat là Server mặc định) trừ khi lập trình viên cung cấp một giá trị ghi đè.
+
+Nơi tìm thấy danh sách cấu hình:
+Bạn có thể tìm thấy danh sách đầy đủ các thuộc tính (Common Application Properties) tại:
+
+Trang tài liệu chính thức: Spring Boot Documentation.
+
+Trong mã nguồn: Tìm kiếm tệp additional-spring-configuration-metadata.json hoặc trong các lớp @ConfigurationProperties của Spring Boot.
